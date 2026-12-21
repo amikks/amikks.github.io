@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://amikks.github.io/sitemap.xml
