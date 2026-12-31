@@ -6,7 +6,7 @@ nav: true
 nav_order: 5
 ---
 
-<p><a href="{{ '/assets/pdf/cv.pdf' | relative_url }}">Download my CV (PDF)</a></p>
+<p><a href="{{ '/assets/pdf/CV_10-15-26.pdf' | relative_url }}">Download my CV (PDF)</a></p>
 
 <iframe
   src="{{ '/assets/pdf/CV_10-15-26.pdf' | relative_url }}"
